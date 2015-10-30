@@ -1,6 +1,6 @@
  Modules for version 1.x.x - Modules, Skins and third party support files for version 1.x.x. These are NOT compatible with version 0.9.7
 
- [Administrative Modules](_Admin) - Additional features and improvements to the game administration tools.
+ [Administrative Modules](Admin) - Additional features and improvements to the game administration tools.
 
  Clan Modules - Additional mods for Clans
 
